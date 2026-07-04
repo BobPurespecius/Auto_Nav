@@ -1,0 +1,52 @@
+# Large datasets and raw sensor data
+/MH_01_easy/
+/MH_03_medium/
+/MH_04_difficult/
+/V1_01_easy/
+/V1_02_medium/
+/00/
+/2011_09_26_drive_0017_sync/
+/dataset-room1_512_16/mav0/
+/dataset-room1_512_16/*.bag
+
+# Downloaded web pages/assets
+/The KITTI Vision Benchmark Suite.html
+/The KITTI Vision Benchmark Suite_files/
+/Computer Vision Group - Datasets - Visual-Inertial Dataset.html
+
+# Heavy/common data files anywhere
+*.bag
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.png
+*.jpg
+*.jpeg
+*.bin
+*.pcd
+*.avi
+*.mp4
+*.db3
+*.active
+*.orig
+.DS_Store
+._*
+
+# Runtime logs and caches
+/logs/
+*.log
+__pycache__/
+*.pyc
+.cache/
+
+# Keep experiment outputs, but ignore large plots/pose graph image cache
+/output/pose_graph/
+/output/*.pdf
+
+# Local reports not submitted
+/output/VINS_Fusion_实验报告说明.txt
+/VINS_Fusion_实验报告说明.txt
+
+# TUM VI dataset folder
+/dataset-room1_512_16/
